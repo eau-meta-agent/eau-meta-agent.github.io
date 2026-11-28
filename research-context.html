@@ -39,7 +39,7 @@
         <div><p class="eyebrow section-number">Research context</p><h1>Where does EAU<br><em>fit?</em></h1></div>
         <div class="overview-copy">
           <p class="lead">EAU studies agent-environment-user co-evolution for LLM agents: an adaptive training system jointly revises the environment, the agent training process, and a simulated user.</p>
-          <p>The method targets multi-turn reinforcement learning with users and tools. It treats the training system as editable, using rollout evidence to select and validate interventions while evaluation remains fixed.</p>
+          <p>EAU targets multi-turn reinforcement learning with users and tools. It uses evidence from training rollouts to select and validate changes to the training system while evaluation conditions stay fixed.</p>
         </div>
       </div>
     </section>
@@ -53,7 +53,7 @@
       </div>
     </section>
     <section class="overview section-pad" id="evidence">
-      <div class="wrap overview-grid"><div><p class="eyebrow section-number">02 / Evidence boundary</p><h2>Training evolves.<br><em>Evaluation stays fixed.</em></h2></div><div class="overview-copy"><p>EAU is evaluated on UserGym, ColBench, and τ²-bench with Qwen3-4B and Qwen2.5-7B-Instruct. Final-test feedback stays outside the adaptation loop. Reported gains describe these benchmark settings and do not establish performance for every agent environment.</p><p><a class="text-link" href="method.html">Read the method summary <span aria-hidden="true">→</span></a></p></div></div>
+      <div class="wrap overview-grid"><div><p class="eyebrow section-number">02 / Evidence boundary</p><h2>Training evolves.<br><em>Evaluation stays fixed.</em></h2></div><div class="overview-copy"><p>EAU excludes final-test feedback when selecting and validating training changes. The paper evaluates EAU on UserGym, ColBench, and τ²-bench with Qwen3-4B and Qwen2.5-7B-Instruct. These results establish gains only for the benchmark settings studied.</p><p><a class="text-link" href="method.html">Read the method summary <span aria-hidden="true">→</span></a></p></div></div>
     </section>
   </main>
   <footer class="wrap section-pad" aria-label="EAU project references">
